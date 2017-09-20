@@ -1,5 +1,3 @@
-Welcome to AlexaHome!
-
 
 ### What is it?
 
