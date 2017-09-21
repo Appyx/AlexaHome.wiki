@@ -24,7 +24,7 @@ If you already know a developer who is ready to share his AWS Account you can sk
 * At the configuration page enter the arn (_arn:aws:lambda..._) of your admin (If you are admin continue with the Admin section)
 * For Authorization Url enter: _https://www.amazon.com/ap/oa/?redirect_url=_
 * Enter the client id from the other tab in your browser
-* For Scope enter :_profile_
+* For Scope enter: _profile_
 * Copy a redirect url and add append it onto the other url in the Authorization URL
 * Select _Auth Code Grant_
 * Enter _https://api.amazon.com/auth/o2/token_ for Access Token URI
