@@ -45,15 +45,28 @@ Keep in mind every time you share your account with another person you need to a
 Now the ugly part is over. Lets start with the fun part.
 
 
-##Manager
-Download
+## Manager
+* Download the manager.jar from the releases section of this repository
+* Start it with `java -jar`
+* Enter _install_
+* Start it again with `java -jar`
+* Enter _add user_
+* During the assistant enter the local ip and port where your skill.jar will be placed later.
+* During the assistant also enter the remote domain and the port where your router can be reached.
+* Take the `lambda.zip` and upload it to your lambda function. (There is a _Upload Zip_ button in the portal)
+* Don't delete the created _AlexaHome_ folder or you will not be able to add another user later.
+* Take the zip-file with your email address and put it somewhere (it contains the skill and the executor)
 
 ## Skill
 
-
-
+* Place your skill at the location you entered during the _add user_ configuration
+* Start it with `java -jar`
 
 ## Executors
 
-
-## Plugins
+* Place the executor at any location you want. You can copy the jar as often as you want and have multiple executors.
+* Start the executor(s) with `java -jar`
+* If your executor(s) and skill are behind the same router start the executor with the `--local` option
+* Now a new folder called _plugins_ is created for each executor you started
+* Place your plugins in there. You can add the [test plugin](https://github.com/Appyx/AlexaHomePlugins/releases) to test your configuration.
+* Open your Alexa App and add skill link with your account and ask her to turn on one of the loaded plugins.
