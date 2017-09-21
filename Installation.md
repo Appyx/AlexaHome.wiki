@@ -61,6 +61,7 @@ Now the ugly part is over. Lets start with the fun part.
 
 * Place your skill at the location you entered during the _add user_ configuration
 * Start it with `java -jar`
+* If you are behind a router you need to configure port forwarding on the router.
 
 ## Executors
 
