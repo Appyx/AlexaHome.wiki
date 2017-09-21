@@ -60,8 +60,8 @@ Now the ugly part is over. Lets start with the fun part.
 * Enter _install_
 * Start it again with `java -jar`
 * Enter _add user_
-* During the assistant enter the local ip and port where your skill.jar will be placed later.
-* During the assistant also enter the remote domain and the port where your router can be reached.
+* During the assistant enter the local ip and port where your skill.jar will be placed in the future (You cannot change this afterwards).
+* During the assistant also enter the remote domain and the port where your router can be reached (The router which routes requests to your skill).
 * Take the `lambda.zip` and upload it to your lambda function. (There is a _Upload Zip_ button in the portal)
 * Don't delete the created _AlexaHome_ folder or you will not be able to add another user later.
 * Take the zip-file with your email address and put it somewhere (it contains the skill and the executor)
