@@ -33,6 +33,18 @@ You can now begin to develop your plugin, compile a jar and place it into the pl
 
 When you ask Alexa to discover your devices. She will tell you that she found your plugins.
 
+
+
+This works the following way: 
+
+Alexa --> Amazon Skill API --> Lambda --> Amazon OAuth --> Lambda -->skill.jar --> executor.jar
+
+Each "arrow" is TLS encrypted and both sides have to prove their identity.
+
+Alexa sends the request to Amazon. Amazon delegates the request wrapped into a predefined Json format to the lambda function. The lambda requests the username for the received OAuth token from the Amazon servers. The lambda knows now how to delegate the request. The skill.jar delegates the request to the executor.jar and it executes the plugin.
+
+
+
 This is just a brief overview. Check out the other pages of the wiki for step-by-step tutorials.
 
 
