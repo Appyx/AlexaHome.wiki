@@ -1,5 +1,14 @@
-## Amazon
+## Introduction
 
+This guide is pretty long but all these steps are necessary.
+Without AlexaHome you would end up with reading the documentation and figuring out how to develop a skill.
+You would need to think about encryption and authentication.
+
+Note that all this steps are also required if you don't use AlexaHome. You only have to do all these steps once. The plugin configuration is really straight forward compared to this guide. 
+Without AlexaHome you would do these steps over and over again for each device.
+
+
+## Amazon
 At first you need to setup some Amazon services.
 If you already know a developer who is ready to share his AWS Account you can skip the Admin part.
 
@@ -64,10 +73,12 @@ Now the ugly part is over. Lets start with the fun part.
 * If you are behind a router you need to configure port forwarding on the router.
 
 ## Executors
-
 * Place the executor at any location you want. You can copy the jar as often as you want and have multiple executors.
 * Start the executor(s) with `java -jar`
 * If your executor(s) and skill are behind the same router start the executor with the `--local` option
 * Now a new folder called _plugins_ is created for each executor you started
 * Place your plugins in there. You can add the [test plugin](https://github.com/Appyx/AlexaHomePlugins/releases) to test your configuration.
-* Open your Alexa App and add skill link with your account and ask her to turn on one of the loaded plugins.
+* Open your Alexa App add the skill and link it with your account.
+* Ask her to turn on one of the loaded plugins (You see the names in the log output of the executor).
+
+Now you can start to develop your own plugins.
