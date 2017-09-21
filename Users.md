@@ -1,7 +1,7 @@
 
 ### User Management
 With the `manager.jar`you can add, remove and list users.
-Each user is defined by a combination of server and client certificate.
+Each user is defined by a combination of server and client certificates.
 These certificates are stored inside the executor skill and lambda skill.
 
 When you invoke the add user command two files are generated:
