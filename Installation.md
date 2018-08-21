@@ -72,6 +72,7 @@ Install the following tools on your system:
 * Take the `lambda.zip` and upload it to your lambda function. (There is a _Upload Zip_ button in the portal)
 * Don't delete the created _AlexaHome_ folder or you will not be able to add another user later.
 * Take the zip-file with your email address and put it somewhere (it contains the skill and the executor)
+* (Note: If you are using a global build directory for gradle, the installer will fail and you don't get a zip with your email address. In this case you have to grab the executor and the skill manually from your directory)
 
 ## Skill
 
