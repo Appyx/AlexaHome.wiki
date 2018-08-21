@@ -54,7 +54,7 @@ Keep in mind every time you share your account with another person you need to a
 Now the ugly part is over. Lets start with the fun part.
 
 
-##Prerequisites
+## Prerequisites
 Install the following tools on your system:
 * git
 * gradle
