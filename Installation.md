@@ -54,6 +54,13 @@ Keep in mind every time you share your account with another person you need to a
 Now the ugly part is over. Lets start with the fun part.
 
 
+##Prerequisites
+Install the following tools on your system:
+* git
+* gradle
+* openssl
+* java
+
 ## Manager
 * Download the manager.jar from the releases section of this repository
 * Start it with `java -jar`
