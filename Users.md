@@ -18,4 +18,4 @@ This will simply backup the current _Certificate Authority_ clone the new reposi
 So no users will be deleted. 
 
 Note that if you update the configuration only new users will get updated executor/skill files.
-If you want to update a current users you have to remove and add them again.
+If you want to update a current user you have to remove and add them again.
