@@ -26,47 +26,21 @@ If a class is already loaded then it will be destroyed and reloaded.
 Each load/reload phase triggers the constructor of the class.
 
 ### Coding Plugins
-First of all take a look at the [test plugins](https://github.com/Appyx/AlexaHomePlugins/tree/master/test/src/com/example/your/plugin).
+First of all take a look at the [current plugins](https://github.com/Appyx/AlexaHomePlugins).
 
 Writing a plugin is really easy.
-* Create a Java/Kotlin project
-* Copy the package [at.rgstoettner.alexahome.plugin.v2](https://github.com/Appyx/AlexaHomePlugins/tree/master/test/src/at/rgstoettner/alexahome/plugin/v2) into your source directory.
+* Clone the AlexaHomePlugins directory
 * Create a class which implements or extends from one of the interfaces.
 * Implement the methods.
-* Create the folder [META-INF/services](https://github.com/Appyx/AlexaHomePlugins/tree/master/test/src/META-INF/services).
-* Create a file inside that folder with the name: _at.rgstoettner.alexahome.plugin.v2.V2Device_
-* List each class including its package name inside this file.
-* Build the jar.
-* Copy the jar into the plugins folder which will be created from the executor on the first startup.
-
-If you want to use the DeviceProvider API you nedd an additional file with the name: _at.rgstoettner.alexahome.plugin.v2.V2DeviceProvider_
+* List each class including its package name inside the _src/main/resources/META-INF/services/_ file that represents the supertype of your class.
+* Build the jar with `gradle fatJar`.
+* Copy the jar from _build/libs_ into the plugins folder which will be created from the executor on the first startup.
 
 The framework looks for all defined classes inside these special files and loads them.
 
 The DeviceProvider API is just another way of loading devices with the benefit that devices can be instantiated at runtime. So you don't have to create a class for each device. You could just read a configuration file, instantiate the devices yourself and provide them to the framework.
 
-
-### Build Plugins
-
-For building a jar the structure of the project is important. Your source directory should contain the following folders:
-* [META-INF/services](https://github.com/Appyx/AlexaHomePlugins/tree/master/test/src/META-INF/services)
-* [at/rgstoettner/alexahome/plugin/v2](https://github.com/Appyx/AlexaHomePlugins/tree/master/test/src/at/rgstoettner/alexahome/plugin/v2)
-* _com/example/your/package/structure_
-
-With IntelliJ IDEA you can easily create a jar:
-* Go to _File/Project_ Structure
-* In the section Artifacts click the plus icon
-* Select _Jar/From modules with dependencies_
-* Select _copy to the output directory and link via manifest_
-* Enter the directory where the _META-INF_ folder is located (usually this is your source directory)
-* Click OK
-* Now on the right side in the _Output Layout_ section there should be a jar.
-* Make sure to remove the Kotlin standard libraries by selecting them and pressing the minus button.
-* Click OK
-* Go to _Build/Build Artifacts_ and click _Build_
-* Now you can copy your plugin from the output directory to the plugins folder of the executor.
-
-TODO: external libraries
+Note that besides the standard `compile` comfiguration of gradle there exists now a `provided` configuration as well. This means that the executor provides the libraries for you. The provided libraries are excluded in the build process.
 
 ### Organizing Plugins
 You can organize your plugins in different ways.
